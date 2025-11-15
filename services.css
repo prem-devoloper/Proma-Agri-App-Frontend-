@@ -1,0 +1,214 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    /* overflow-x: hidden; */
+}
+
+body
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    overflow-x: hidden;
+}
+.container
+{
+    width: 100%;
+    height: 170px;
+    background-color: rgba(0,0,0,0.4);
+    display: flex;
+    /* position: fixed;
+    top: 0; */
+}
+.logo
+{
+    margin: 30px 20px 20px 20px;
+    width: 350px;
+    height: 150px;
+    background-image: url("logo.png");
+    background-size: cover;
+    background-position: center;
+}
+.btn1
+{
+    height: 50px;
+    width: 140px;
+    font-size: 23px;
+    font-weight:bold ;
+    border:2px solid #1f1f1f;
+    background-color: rgb(67, 244, 51);
+    color: #fff;
+    margin: 70px 20px 20px 20px;
+    border-radius: 10px;
+}
+.btn1:hover
+{
+   color: rgb(67, 244, 51);
+   background-color: #1f1f1f;
+   border: 2px solid  rgb(67, 244, 51);
+}
+
+.navbar
+{
+    margin-top: 70px;
+    margin-left: 250px;
+}
+nav ul li
+{
+   display: inline-block;
+   list-style: none;
+   margin:10px 20px;
+}
+
+nav ul li a
+{
+   text-decoration: none;
+   color:#fff;
+   font-size: 24px;
+   transition: 0.5s;
+   position:relative;
+   font-weight: bold;
+   
+}
+nav ul li a::after{
+   content: '';
+   width:0;
+   height:5px;
+   background:rgb(67, 244, 51);
+   position:absolute;
+   left:0;
+   bottom: -6px;
+   transition:0.5s  
+}
+
+nav ul li a:hover::after
+{
+   width:100%;
+}
+
+.banner
+{
+    width: 100%;
+    height: 160px;
+    background: url("banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-top: 80px;
+}
+.banner h1{
+    font-size: 5rem;
+    color: #fff;
+    
+}
+.cards
+{
+    height: auto;
+    width: 100vw;
+    /* background:linear-gradient(rgb(165, 231, 160),rgb(78, 231, 78)); */
+    background: whitesmoke;
+    display: grid;
+   grid-template-rows:2fr 2fr;
+   grid-template-columns:1fr 1fr 1fr;
+}
+
+.box
+{
+    height: 400px;
+    width: 400px;
+    background-color: #fff;
+    border: 1px solid #fff;
+    margin: 50px 20px;
+    font-size: 22px;
+    border-radius: 15px;
+    padding: 20px 20px;
+    box-shadow: 15px 15px 10px 10px rgba(113, 241, 91, 0.603);
+}
+.box:hover
+{
+    /* background-color: rgb(67, 244, 51); */
+    transition:background 1s, transform 0.5s;
+    transform: translateY(-15px);
+    color: black;
+    border: 2px solid #fff;
+}
+.box h2
+{
+    margin:20px 60px;
+}
+.box i{
+    font-size: 50px;
+    color: rgb(67, 244, 51);
+    margin-left: 150px;
+}
+.box li
+{
+    margin: 5px 2px;
+}
+
+
+.footer
+{
+    height: 300px;
+    color: #fff;
+    width: 100%;
+    background-color: #020527;
+    margin-top: 100px;
+    padding-top: 40px;
+}
+
+.footer h2{
+    text-decoration: underline;
+    font-size: 32px;
+}
+
+.contactinfo
+{
+    height: 200px;
+    width: 90%;
+    margin: 50px 100px;
+    display: flex;
+}
+.contact
+{
+    height: 180px;
+    width: 300px;
+    font-size: 25px;
+    color: #fff;
+    padding: 15px 15px;
+    margin-left: 150px;
+}
+.contact p:hover{
+    color: rgb(67, 244, 51);
+
+}
+.contact h2{
+    font-size: 25px;
+    margin:20px 20px;
+}
+.contact i{
+    margin: 15px 15px;
+}   
+
+.social
+{
+    height: 180px;
+    width: 300px;
+    float: left;
+    margin-left: 200px;
+}
+
+.social h2{
+    text-decoration: underline;
+    font-size: 25px;
+    margin-bottom: 40px;
+    margin-left:50px;
+}
+
+.social i{
+    font-size: 35px;
+    color: #fff;
+    margin: 10px 10px;
+}
+.social i:hover{
+    color:rgb(67, 244, 51);
+}
+
